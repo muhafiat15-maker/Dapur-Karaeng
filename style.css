@@ -196,76 +196,87 @@ body::after {
   z-index: 0;
 }
 
-/* Section-specific backgrounds with palette & subtle transitions */
+/* =============================================
+   SECTION BACKGROUNDS — Gradient Palet + Pattern Sulawesi
+   Kenaikan opacity pattern & glow agar motif terlihat.
+   ============================================= */
+
+/* TENTANG KAMI — Cream hangat → cream keemasan
+   Tone lembut untuk kesan story-telling.
+   Pattern ombak Sulawesi opacity 0.07, glow gold 0.07, maroon 0.04 */
 .section-about {
   background:
-    /* Transition from features-strip maroon to cream */
     linear-gradient(180deg, rgba(74, 15, 15, 0.03) 0%, transparent 50px),
-    /* Subtle organic curve pattern (Sulawesi-inspired) */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cpath d='M0 200 Q100 100 200 200 T400 200' stroke='%23C89B3C' stroke-width='0.5' fill='none' opacity='0.03'/%3E%3Cpath d='M0 250 Q120 150 220 250 T400 250' stroke='%23C89B3C' stroke-width='0.3' fill='none' opacity='0.02'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 80% 20%, rgba(200, 155, 60, 0.03) 0%, transparent 50%),
-    radial-gradient(ellipse at 20% 80%, rgba(139, 30, 30, 0.015) 0%, transparent 50%),
-    #FFF7EE;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cpath d='M0 200 Q100 100 200 200 T400 200' stroke='%23C89B3C' stroke-width='0.7' fill='none' opacity='0.07'/%3E%3Cpath d='M0 250 Q120 150 220 250 T400 250' stroke='%23C89B3C' stroke-width='0.5' fill='none' opacity='0.05'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 80% 10%, rgba(200, 155, 60, 0.07) 0%, transparent 50%),
+    radial-gradient(ellipse at 20% 85%, rgba(139, 30, 30, 0.04) 0%, transparent 50%),
+    linear-gradient(180deg, #FFF7EE 0%, #FFEFE0 100%);
 }
 
+/* KEUNGGULAN — Beige → beige gold hangat
+   Terasa hangat dan mewah, cocok untuk value propositions.
+   Pattern spice dots: maroon 0.06, gold 0.08. Glow gold 0.08 */
 .section-excellence {
   background:
-    /* Transition from about cream to beige */
     linear-gradient(180deg, rgba(255, 247, 238, 0.5) 0%, transparent 60px),
-    /* Leaf/spice dot pattern */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='1.5' fill='%238B1E1E' opacity='0.03'/%3E%3Ccircle cx='25' cy='25' r='1' fill='%23C89B3C' opacity='0.035'/%3E%3Ccircle cx='75' cy='75' r='1' fill='%23C89B3C' opacity='0.035'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 30% 30%, rgba(200, 155, 60, 0.03) 0%, transparent 50%),
-    #F6EBDD;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='1.5' fill='%238B1E1E' opacity='0.06'/%3E%3Ccircle cx='25' cy='25' r='1' fill='%23C89B3C' opacity='0.08'/%3E%3Ccircle cx='75' cy='75' r='1' fill='%23C89B3C' opacity='0.08'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 30% 30%, rgba(200, 155, 60, 0.08) 0%, transparent 50%),
+    linear-gradient(180deg, #F6EBDD 0%, #F0E5D0 100%);
 }
 
+/* PRODUK — Putih → cream ringan
+   Bersih dan fokus pada produk, tanpa gangguan visual.
+   Pattern diamond dots gold 0.07. Glow gold 0.06 */
 .section-products {
   background:
-    /* Transition from excellence beige to white */
     linear-gradient(180deg, rgba(246, 235, 221, 0.5) 0%, transparent 60px),
-    /* Subtle diamond dot pattern */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1' fill='%23C89B3C' opacity='0.035'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 50% 0%, rgba(200, 155, 60, 0.025) 0%, transparent 50%),
-    #FFFFFF;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1.2' fill='%23C89B3C' opacity='0.07'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 50% 0%, rgba(200, 155, 60, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, #FFFFFF 0%, #FFFBF5 100%);
 }
 
+/* PEMBAYARAN — Cream muda → cream gold
+   Nuansa hangat menenangkan untuk transaksi.
+   Pattern wave gold 0.07. Glow maroon 0.05 */
 .section-payment {
   background:
-    /* Transition from white to cream muda */
     linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, transparent 50px),
-    /* Subtle wave pattern */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='60'%3E%3Cpath d='M0 30 Q50 0 100 30 T200 30' stroke='%23C89B3C' stroke-width='0.4' fill='none' opacity='0.03'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 70% 50%, rgba(139, 30, 30, 0.02) 0%, transparent 50%),
-    #FFF9F0;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='60'%3E%3Cpath d='M0 30 Q50 0 100 30 T200 30' stroke='%23C89B3C' stroke-width='0.5' fill='none' opacity='0.07'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 70% 40%, rgba(139, 30, 30, 0.05) 0%, transparent 50%),
+    linear-gradient(180deg, #FFF9F0 0%, #F5EDD8 100%);
 }
 
+/* GALERI — Putih → cream pucat lembut
+   Latar bersih agar foto produk menonjol.
+   Pattern grid dots gold 0.06. Glow gold 0.06 */
 .section-gallery {
   background:
-    /* Transition from cream muda to white */
     linear-gradient(180deg, rgba(255, 249, 240, 0.5) 0%, transparent 50px),
-    /* Subtle grid/dot pattern */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Ccircle cx='40' cy='40' r='0.8' fill='%23C89B3C' opacity='0.03'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 30% 60%, rgba(200, 155, 60, 0.025) 0%, transparent 50%),
-    #FFFFFF;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Ccircle cx='40' cy='40' r='1' fill='%23C89B3C' opacity='0.06'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 30% 60%, rgba(200, 155, 60, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, #FFFFFF 0%, #FDFAF5 100%);
 }
 
+/* TESTIMONI — Cream terang → cream emas
+   Hangat dan meyakinkan untuk social proof.
+   Pattern bintang gold 0.06–0.07. Glow gold 0.07 */
 .section-testimonials {
   background:
-    /* Transition from white to cream terang */
     linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, transparent 50px),
-    /* Star/sparkle motif */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M60 10 L63 40 L90 45 L65 60 L70 90 L60 70 L50 90 L55 60 L30 45 L57 40 Z' fill='%23C89B3C' opacity='0.02'/%3E%3Cpath d='M30 100 L31 105 L35 106 L32 108 L33 112 L30 110 L27 112 L28 108 L25 106 L29 105 Z' fill='%23C89B3C' opacity='0.025'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 50% 30%, rgba(200, 155, 60, 0.025) 0%, transparent 50%),
-    #FFFBF5;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M60 10 L63 40 L90 45 L65 60 L70 90 L60 70 L50 90 L55 60 L30 45 L57 40 Z' fill='%23C89B3C' opacity='0.06'/%3E%3Cpath d='M30 100 L31 105 L35 106 L32 108 L33 112 L30 110 L27 112 L28 108 L25 106 L29 105 Z' fill='%23C89B3C' opacity='0.07'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 50% 30%, rgba(200, 155, 60, 0.07) 0%, transparent 50%),
+    linear-gradient(180deg, #FFFBF5 0%, #FDF3E3 100%);
 }
 
+/* FAQ — Beige muda → beige hangat
+   Kalem dan bersahabat untuk pertanyaan.
+   Pattern garis Lontara gold 0.07. Glow gold 0.07 */
 .section-faq {
   background:
-    /* Transition from cream terang to beige muda */
     linear-gradient(180deg, rgba(255, 251, 245, 0.5) 0%, transparent 50px),
-    /* Subtle horizontal line pattern (Lontara-inspired) */
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='40'%3E%3Cline x1='0' y1='20' x2='200' y2='20' stroke='%23C89B3C' stroke-width='0.3' opacity='0.03'/%3E%3C/svg%3E") repeat,
-    radial-gradient(ellipse at 50% 50%, rgba(200, 155, 60, 0.03) 0%, transparent 50%),
-    #F5F0E8;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='40'%3E%3Cline x1='0' y1='20' x2='200' y2='20' stroke='%23C89B3C' stroke-width='0.5' opacity='0.07'/%3E%3C/svg%3E") repeat,
+    radial-gradient(ellipse at 50% 50%, rgba(200, 155, 60, 0.07) 0%, transparent 50%),
+    linear-gradient(180deg, #F5F0E8 0%, #EDE4D4 100%);
 }
 
 /* Section Container - clean layout tanpa glass box */
@@ -301,17 +312,17 @@ body::after {
   fill: currentColor;
 }
 
-/* Wave divider colors — match the NEXT section's background */
+/* Wave divider colors — match the NEXT section's gradient midpoint */
 .features-strip .wave-divider {
-  color: #FFF7EE; /* about section */
+  color: #FFF2E5; /* about section */
 }
 
 .excellence .wave-divider {
-  color: #FFFFFF; /* products section */
+  color: #FFFDF8; /* products section */
 }
 
 .payment .wave-divider {
-  color: #FFFFFF; /* gallery section */
+  color: #FEFCF7; /* gallery section */
 }
 
 .section:not(.features-strip):not(.cta-final):not(.hero) .wave-divider {
@@ -1311,6 +1322,14 @@ button {
   background: linear-gradient(135deg, #f8f0e8 0%, #f0e4d0 100%);
 }
 
+/* Variant untuk foto portrait agar tidak terpotong */
+.product-img-wrap--contain {
+  background: linear-gradient(145deg, #2a1a0e 0%, #3d2410 40%, #4a2c14 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .product-img-placeholder {
   height: 220px;
   display: flex;
@@ -1326,6 +1345,16 @@ button {
   width: 100%;
   height: 220px;
   object-fit: cover;
+  transition: transform .5s ease;
+}
+
+/* Gambar dalam container contain: tampil penuh, tidak terpotong */
+.product-img-wrap--contain img {
+  width: 100%;
+  height: 270px;
+  object-fit: contain;
+  object-position: center;
+  padding: 8px;
   transition: transform .5s ease;
 }
 
@@ -3228,3 +3257,160 @@ button {
 .scroll-reveal-left.delay-7,
 .scroll-reveal-right.delay-7,
 .scroll-reveal-zoom.delay-7 { transition-delay: .7s; }
+
+/* ========== FLOATING ACTION BUTTONS ========== */
+.float-btn {
+  position: fixed;
+  right: 24px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.float-btn svg {
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.float-label {
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-width 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.3s ease,
+              padding 0.3s ease;
+  padding-right: 0;
+}
+
+.float-btn:hover .float-label {
+  max-width: 140px;
+  opacity: 1;
+  padding-right: 4px;
+}
+
+.float-btn:hover {
+  padding: 14px 20px 14px 16px;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.25);
+}
+
+/* WhatsApp button — green */
+.float-wa {
+  bottom: 28px;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+}
+
+.float-wa::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50px;
+  background: rgba(37, 211, 102, 0.35);
+  z-index: -1;
+  animation: fabPulse 2.5s ease-in-out infinite;
+}
+
+/* Instagram button — gradient */
+.float-ig {
+  bottom: 90px;
+  background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.float-ig::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50px;
+  background: rgba(225, 48, 108, 0.3);
+  z-index: -1;
+  animation: fabPulse 2.8s ease-in-out infinite 0.5s;
+}
+
+@keyframes fabPulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.15); opacity: 0; }
+}
+
+/* ========== BACK TO TOP BUTTON ========== */
+.back-to-top {
+  position: fixed;
+  bottom: 28px;
+  left: 24px;
+  z-index: 999;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(139, 30, 30, 0.25);
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.back-to-top svg {
+  stroke: currentColor;
+  fill: none;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(139, 30, 30, 0.35);
+  background: linear-gradient(135deg, var(--maroon-light) 0%, var(--maroon) 100%);
+}
+
+/* ========== FLOATING BUTTONS RESPONSIVE ========== */
+@media (max-width: 768px) {
+  .float-btn {
+    right: 16px;
+    padding: 12px;
+  }
+
+  .float-wa {
+    bottom: 20px;
+  }
+
+  .float-ig {
+    bottom: 78px;
+  }
+
+  .float-btn:hover {
+    padding: 12px 16px 12px 14px;
+  }
+
+  .float-btn svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .back-to-top {
+    left: 16px;
+    width: 42px;
+    height: 42px;
+    bottom: 20px;
+  }
+}
